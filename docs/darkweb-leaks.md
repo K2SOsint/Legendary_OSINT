@@ -25,6 +25,7 @@
 - [IntelligenceX](https://intelx.io) — Leaks & darknet indexing  
 - [OCCRP Aleph](https://aleph.occrp.org) — Public leaks & investigations  
 - [LeakCheck](https://leakcheck.io/) — Search across 10+ billion leaked records from 1,300+ data breaches by email, username, phone, or domain  
+- [BreachDetect](https://breachdetect.net/domain-breach-check) — Free, no-signup domain lookup showing how many leaked records for a company domain appear across stealer logs and breached databases, with masked samples  
 
 ### Ransomware Leak Site Tracking
 - [RansomLook](https://www.ransomlook.io/) — Open-source tracking of ransomware group leak sites, claims, and threat actors, with a public API  
