@@ -54,6 +54,7 @@
 - [IP Location](https://iplocation.net/) — Approximate IP geolocation  
 - [Maxmind](https://maxmind.com/) — Geo IP tool  
 - [IPinfo](https://ipinfo.io/) — IP geolocation, ASN, and privacy detection data; free Lite tier with country-level data and ASN  
+- [IP2Location.io](https://www.ip2location.io/) — IP geolocation, ASN, ISP, usage type, and proxy detection; free plan of 50,000 lookups a month  
 - [CentralOps](https://centralops.net/co/) — Network lookup toolkit (traceroute, nslookup, dig, whois, ping, Domain/Email Dossier)  
 - [BroadbandSearch Network Tools](https://www.broadbandsearch.net/network-tools) — Free network diagnostic tools (successor to the old network-tools.com, which now redirects here)  
 - [ping.pe](https://ping.pe/) — Ping, MTR, TCP, DNS, and BGP tests from 170+ locations worldwide  
