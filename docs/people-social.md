@@ -71,6 +71,7 @@
 - [SnooSnoop](https://snoosnoop.com/) — Analyze a Reddit user's comments, posts, and karma with charts  
 - [Reveddit](https://reveddit.com/) — Reveals Reddit content that was removed by moderators or filters (needs JavaScript)  
 - [Arctic Shift](https://arctic-shift.photon-reddit.com/) — Archive of Reddit posts and comments that can be searched or downloaded  
+- [Permafind](https://permafind.com/) — Reads public Reddit posts, comment threads and profiles without login, labeling deleted and removed items, with user and subreddit search by date  
 
 ---
 
