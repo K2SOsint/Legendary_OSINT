@@ -25,7 +25,8 @@
 - [MeVer Image Verification Assistant](https://mever.iti.gr/forensics/) — Web-based image forensics to help assess whether a photo has been manipulated  
 - [Sherloq](https://github.com/GuidoBartoli/sherloq) — Open-source desktop toolset for digital image forensic analysis  
 - [Aperi'Solve](https://www.aperisolve.com/) — Online layer and steganography analysis of images to reveal hidden data  
-- [Content Credentials Verify](https://verify.contentauthenticity.org/) — Check an image's provenance and edit history when it carries C2PA Content Credentials  
+- [Content Credentials Verify](https://verify.contentauthenticity.org/) — Check an image's provenance and edit history when it carries C2PA Content Credentials
+- [SiliconAperture](https://kluter.github.io/SiliconAperture/) — Measures an object's size or its distance from a single photo, processed locally in the browser
 
 ### Image Enhancement & Object Identification
 - [Photopea](https://www.photopea.com/) — Free browser-based photo editor for cropping, adjusting levels, and annotating images  
