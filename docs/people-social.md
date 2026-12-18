@@ -98,6 +98,7 @@
 - [TikTok-Scraper](https://github.com/drawrowfly/tiktok-scraper) — Download videos, scrape metadata (many GitHub TikTok scrapers break when TikTok changes its internals, so check recent activity before relying on it)  
 - [Urlebird](https://urlebird.com/) — View TikTok profiles without login  
 - [Exolyt](https://exolyt.com/) — TikTok analytics and monitoring (free trial)  
+- [TikTokVDL](https://tiktokvdl.com/) — Browser-based utility to save public TikTok videos as MP4 and public photo slideshows without login or browser extensions  
 
 ---
 
