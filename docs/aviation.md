@@ -15,7 +15,8 @@
 - [Planespotters](https://www.planespotters.net/) — Civil aviation spotting and aircraft registry  
 - [Airfighters](https://www.airfighters.com/) — Military aircraft database with photos  
 - [LocalizaTodo](https://www.localizatodo.com/html5/) — Real-time vessel and aircraft tracking  
-- [FlightConnections](https://www.flightconnections.com) — Interactive airline route maps  
+- [FlightConnections](https://www.flightconnections.com) — Interactive airline route maps
+- [WhatFliesWhere](https://whatflieswhere.com/airports) — Nonstop route maps for 3,000+ airports, with airlines, days flown and seasonal dates
 - [NATO/US Military Tracker](http://www.planeflighttracker.com/2014/04/united-states-military-aircraft-in.html) — Reference list of US military aircraft ICAO codes for use with live trackers  
 
 ### Aircraft Databases
