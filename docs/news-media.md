@@ -35,6 +35,7 @@
 - [LiveNewsNow](https://www.livenewsnow.com/) — Live streaming of US news channels  
 - [Internet Archive TV News Archive](https://archive.org/details/tv) — Search closed captions of 3 million+ US broadcasts and cite or compare short clips  
 - [EarthCam](https://www.earthcam.com/) — Live webcams from around the world  
+- [Pultonaut](https://pultonaut.app/en/tv/genre/news/) — Browser player for public live TV and radio streams from 160+ countries, including about 700 news channels, sorted by country and genre  
 
 ### Alerts & Change Monitoring
 - [Google Alerts](https://www.google.com/alerts) — Email alerts for new web content matching your keywords  
