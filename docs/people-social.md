@@ -154,7 +154,8 @@
 - [Socialscan](https://github.com/iojw/socialscan) — Check username/email across services (last release January 2023)  
 - [UserSearch](https://usersearch.com/) — Paid OSINT platform combining 18 search types and 100+ data sources with shared case management  
 - [IDcrawl](https://www.idcrawl.com/) — Free people search aggregating social media profiles and public web information  
-- [Pipl](https://pipl.com/) — Commercial identity intelligence platform for investigations and fraud prevention (enterprise-focused)  
+- [Pipl](https://pipl.com/) — Commercial identity intelligence platform for investigations and fraud prevention (enterprise-focused)
+- [SFF](https://sffaddon.com) — Free, no-login web app, browser extension, and Android app that searches public social media profiles across 30+ platforms by real name or username/handle, separating direct/possible matches from mentions
 
 ---
 
