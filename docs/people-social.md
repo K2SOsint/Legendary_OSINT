@@ -98,6 +98,7 @@
 - [TikTok-Scraper](https://github.com/drawrowfly/tiktok-scraper) — Download videos, scrape metadata (many GitHub TikTok scrapers break when TikTok changes its internals, so check recent activity before relying on it)  
 - [Urlebird](https://urlebird.com/) — View TikTok profiles without login  
 - [Exolyt](https://exolyt.com/) — TikTok analytics and monitoring (free trial)  
+- [Unduhku](https://unduhku.com/) — Free browser-based TikTok downloader for saving public videos (MP4), lossless muted MP4, MP3/M4A audio, and Photo Mode JPG/ZIP slides without login  
 
 ---
 
