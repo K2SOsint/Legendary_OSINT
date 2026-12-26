@@ -18,3 +18,4 @@
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Download and archive YouTube videos  
 - [archivebox](https://github.com/ArchiveBox/ArchiveBox) — Self-hosted webpage archiving solution  
 - [SingleFile](https://github.com/gildas-lormeau/SingleFile) — Browser extension to save complete pages as a single HTML
+- [Deleted Tweets Finder](https://deletedtweetsfinder.com/) — Checks archived public X/Twitter posts by combining Wayback Machine CDX records across twitter.com, x.com, and mobile.twitter.com with live availability checks and Snowflake timestamp decoding
