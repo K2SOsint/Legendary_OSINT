@@ -62,7 +62,8 @@
 
 ### Location Estimation
 - [GeoSpy.ai](https://geospy.ai) — Locates images through AI pixel analysis; used by law enforcement and government teams, demo access via request  
-- [Picarta](https://picarta.ai) — Predicts a photo's location from architecture, landscape, and signage, no EXIF data required  
+- [Picarta](https://picarta.ai) — Predicts a photo's location from architecture, landscape, and signage, no EXIF data required
+- [TracePoint](https://kluter.github.io/TracePoint/) — Locates where a photo was taken by matching landmarks in it to the map, with the photo processed locally in the browser
 - [Findthatspot (SPOT)](https://www.findthatspot.io/) — Search for combinations of objects in public space using OSM data, to locate features for geolocation  
 - [PeakFinder](https://www.peakfinder.com/) — Identify mountains and terrain from coordinates  
 - [PeakVisor](https://peakvisor.com/) — Mountain identification and 3D terrain maps  
@@ -80,7 +81,8 @@
 - [ShadowMap](https://app.shadowmap.org/) — Sunlight and shadow simulation on a 3D map  
 - [SunCalc](https://suncalc.org/) — Calculate sun position and shadows for a given time  
 - [SunEarthTools](https://www.sunearthtools.com/dp/tools/pos_sun.php) — Sun position and sun path tracking  
-- [Bellingcat ShadowFinder](https://github.com/bellingcat/ShadowFinder) — Estimates the points on the Earth's surface where a shadow of a particular length could occur  
+- [Bellingcat ShadowFinder](https://github.com/bellingcat/ShadowFinder) — Estimates the points on the Earth's surface where a shadow of a particular length could occur
+- [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) — Browser port of Bellingcat's ShadowFinder that shows possible locations on a globe, without the Colab notebook
 
 ### Geospatial Analysis Tools
 - [QGIS](https://qgis.org/) — Open-source desktop GIS application  
