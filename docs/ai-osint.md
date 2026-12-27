@@ -31,3 +31,4 @@
 
 ### AI OSINT Tooling
 - [Nexus OSINT](https://www.nexus-osint.ai/) — Paid agentic OSINT platform for company, sanctions, PEP and crypto research with source-linked findings.
+- [vimplement MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) — MIT-licensed zero-auth Streamable HTTP remote MCP server and local stdio servers for read-only OSINT lookups across OFAC SDN sanctions, SEC EDGAR filings, CISA KEV and NVD CVEs, SAM.gov, EU TED tenders, Norway Brreg company records, and DNS MX/SPF/DMARC checks.
