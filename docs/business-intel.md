@@ -6,6 +6,7 @@
 - [CB Insights](https://www.cbinsights.com/) — Market intelligence and company data (commercial)  
 - [Craft.co](https://global.craft.co/) — Company profiles and org intelligence  
 - [Crunchbase](https://www.crunchbase.com/) — Business and startup intelligence (freemium)  
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/benchmarks/company-registries) — Company registry APIs ranked on quality, speed and cost, callable with one API key (freemium)  
 - [OpenCorporates](https://opencorporates.com/) — Global database of company registrations  
 - [PitchBook](https://pitchbook.com/) — Private equity and venture capital database (commercial)  
 - [PrivCo](https://www.privco.com/) — Private company financial intelligence (commercial)  

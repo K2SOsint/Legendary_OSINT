@@ -7,6 +7,7 @@
 - [Andi Search](https://andisearch.com/) — Conversational search engine with AI answers  
 - [You.com](https://you.com/) — Web search API for grounding AI agents/LLMs in live results  
 - [Exa](https://exa.ai/) — AI-native search API built for grounding agents in real-time web data  
+- [Firecrawl](https://www.firecrawl.dev/) — Web search and scraping API that returns pages as Markdown or JSON for AI agents  
 
 ### AI Research & Note-Taking Assistants
 - [Gemini Notebook (formerly NotebookLM)](https://notebook.google/) — Google's source-grounded research assistant; summarizes and answers questions from uploaded documents  
