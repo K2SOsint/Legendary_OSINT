@@ -31,6 +31,7 @@
 - [Profundis](https://profundis.io) - Find subdomains and follow connections between websites through shared IPs, certificates and tracking IDs. The free web plan includes up to 300 subdomains per lookup using monthly credits.  
 
 - [BrandShield](https://brand.shipbastion.com/) — Free read-only IANA RDAP domain availability, 28-variant typosquatting lookalike, USPTO trademark, and handle lookup  
+- [Sumlator](https://sumlator.com/explorer) — Free zero-login passive domain intelligence platform, public JSON API, CLI, and 20-tool MCP server covering 6.6M+ crawled websites, 19.39M+ ranked domains, DNS/TLS/SPF/DMARC, reverse IP/ASN pivots, and a 126.1M-domain Common Crawl backlink graph
 
 ### Certificates and DNS
 - [crt.sh](https://crt.sh/) — Certificate Transparency logs  
